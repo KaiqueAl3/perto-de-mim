@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(flutter create *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(sed -i '' 's/\\\\.withOpacity\\(\\\\\\([0-9.]*\\\\\\)\\)/.withValues\\(alpha: \\\\1\\)/g' lib/screens/home_screen.dart lib/screens/preferences_screen.dart lib/screens/results_screen.dart lib/widgets/place_card.dart)",
+      "Bash(sed -i '' 's/colorScheme\\\\.surfaceVariant/colorScheme.surfaceContainerHighest/g' lib/screens/preferences_screen.dart lib/widgets/place_card.dart)",
+      "Bash(sed -i '' 's/throw LocationServiceException\\(/throw const LocationServiceException\\(/g' lib/services/location_service.dart)",
+      "Bash(sed -i '' \"s/_LoadingView\\(message: 'Preparando...'\\)/const _LoadingView\\(message: 'Preparando...'\\)/g\" lib/screens/results_screen.dart)",
+      "Bash(flutter doctor *)",
+      "Bash(ls /Applications | grep -i android 2>&1; ls ~/Library/Android 2>&1; which adb 2>&1)",
+      "Bash(pkill -f \"flutter_tools.snapshot run\")",
+      "Bash(rm -rf /tmp/chrome_dev_pertodebim)",
+      "Bash(flutter run *)",
+      "Bash(flutter build *)",
+      "Read(//Applications/**)",
+      "Bash(/usr/local/bin/docker --version)",
+      "Bash(/usr/bin/docker --version)",
+      "Read(//Users/kaiquealencar/Documents/clinica-m-dica-API/**)",
+      "Bash(docker compose *)",
+      "Bash(docker exec *)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__tabs_create_mcp",
+      "Bash(brew install *)",
+      "Bash(brew list *)",
+      "Bash(cloudflared --version)",
+      "Bash(python3 -m http.server 8080)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" https://shame-cas-reuters-reproductive.trycloudflare.com)",
+      "Bash(curl -s https://shame-cas-reuters-reproductive.trycloudflare.com)",
+      "Bash(cat \"/Users/kaiquealencar/Downloads/flutter/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy\" 2>/dev/null | grep -A2 \"minSdkVersion\" | head -10 || grep -r \"minSdkVersion\" \"/Users/kaiquealencar/Downloads/flutter/packages/flutter_tools/\" 2>/dev/null | grep \"= 21\\\\|= 16\\\\|= 19\\\\|= 23\" | head -5)",
+      "Bash(grep -r \"kFlutterMinSdkVersion\\\\|minSdkVersion\" \"/Users/kaiquealencar/Downloads/flutter/packages/flutter_tools/gradle/\" 2>/dev/null | grep -v \".class\" | head -10)"
+    ]
+  }
+}
